@@ -8,8 +8,9 @@ Welcome to the Autosave Program guide for Baldur's Gate 3! This program is desig
 
 [Troubleshooting](#troubleshooting)
 
-
 [FAQs](#faqs)
+
+[Download](#Download)
 
 
 ## Steps-To-Use
@@ -47,6 +48,14 @@ A: The Autosave Program operates discreetly in the background and should not imp
 A: Yes, you can uninstall the Autosave Program without affecting your existing saves. The program only automates the saving process and doesn't interfere with the game's core files.
 
 Enjoy your gaming experience with the convenience of automated saves using the Autosave Program. If you have any further questions or suggestions, feel free to reach out to me on this github page.
+
+
+
+## Download
+
+**Windows only**
+
+[Baldur's Gate 3 Auto-Save.exe](https://github.com/luispereira223/BaldursGate3-Autosave/blob/main/Baldur's%20Gate%203%20Auto-Save.exe)
 
 **Disclaimer**
 Before using the Autosave Program, it's important to note:
