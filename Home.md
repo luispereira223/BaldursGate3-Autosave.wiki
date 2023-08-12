@@ -1,4 +1,4 @@
-# Baldur's Gate 3 Auto Save Program
+# Baldur's Gate 3 Auto-Save Custom
 
 Welcome to the Autosave Program guide for Baldur's Gate 3! This program is designed to help you automate the process of saving your game progress at regular intervals. Follow these simple steps to set up and use the Autosave Program to enhance your gaming experience.
 
