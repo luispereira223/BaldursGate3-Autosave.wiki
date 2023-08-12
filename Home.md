@@ -28,9 +28,9 @@ Welcome to the Autosave Program guide for Baldur's Gate 3! This program is desig
 ## Troubleshooting
 Encountering issues with the Autosave Program? Here are a few steps you can take to troubleshoot:
 
-Application Not Launching: Ensure that you have the latest version of the Autosave Program installed. If the issue persists, check for any antivirus or security software that might be blocking the program's launch.
+**Application Not Launching:** Ensure that you have the latest version of the Autosave Program installed. If the issue persists, check for any antivirus or security software that might be blocking the program's launch.
 
-Autosaves Not Triggering: Double-check the interval you've set in the program. If the interval is too short, the program might not trigger frequent autosaves. And check and ensure you don't have any application that is linked to the F5 key
+**Autosaves Not Triggering:** Double-check the interval you've set in the program. If the interval is too short, the program might not trigger frequent autosaves. And check and ensure you don't have any application that is linked to the F5 key
 
 
 ## FAQs
