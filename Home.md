@@ -10,7 +10,7 @@ Welcome to the Autosave Program guide for Baldur's Gate 3! This program is desig
 
 [FAQs](#faqs)
 
-[Download](#Download)
+[Download](#download)
 
 
 ## Steps-To-Use
